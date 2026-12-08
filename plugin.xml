@@ -123,16 +123,23 @@
         <resource-file src="src/ios/icons/light.png" />
         <resource-file src="src/ios/icons/light@2x.png" />
         <resource-file src="src/ios/icons/light@3x.png" />
+		  <resource-file src="src/ios/icons/light@2x~ipad.png" />
+        <resource-file src="src/ios/icons/light@3x~ipad.png" />
 
         <!-- DARK -->
         <resource-file src="src/ios/icons/dark.png" />
         <resource-file src="src/ios/icons/dark@2x.png" />
         <resource-file src="src/ios/icons/dark@3x.png" />
+		  <resource-file src="src/ios/icons/dark@2x~ipad.png" />
+        <resource-file src="src/ios/icons/dark@3x~ipad.png" />
 
         <!-- PRIVATE -->
         <resource-file src="src/ios/icons/private.png" />
         <resource-file src="src/ios/icons/private@2x.png" />
         <resource-file src="src/ios/icons/private@3x.png" />
+		  <resource-file src="src/ios/icons/private@2x~ipad.png" />
+        <resource-file src="src/ios/icons/private@3x~ipad.png" />
+
 
         <!-- ✅ Alternate icon declarations -->
         <config-file target="*-Info.plist" parent="CFBundleIcons">
